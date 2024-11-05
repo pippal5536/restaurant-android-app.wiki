@@ -1,3 +1,4 @@
+**The app should be in MVVM standrad**
 ### 1. **User Features**
 
 #### **Account Management**
